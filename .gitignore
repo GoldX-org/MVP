@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+
+server/.pg-data/
+server/.pg-test/
+server/.sqlite-test/
+server/prisma/*.db
+server/prisma/*.db-*
